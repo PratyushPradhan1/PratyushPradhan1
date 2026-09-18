@@ -1,22 +1,19 @@
-Hi, I'm Pratyush Pradhan
+# Hi, I'm Pratyush Pradhan 👋
 
-BBA student focused on Business Analytics, Finance,
-and data-driven decision making.
+### BBA @ IIM Bangalore | Business Analytics & Finance
 
-What I work with
-→ Python | SQL | Power BI | Excel | Pandas | NumPy | scikit-learn
+I’m interested in **Business Analytics, Finance, and data-driven decision making**.  
+I enjoy turning data into insights using **Python, SQL, Power BI, and Excel**.
 
-Featured Projects
-→ MedSpa Customer Segmentation
-→ Social Media Analytics
-→ Last Mile
+### 🛠️ Skills
+`Python` `SQL` `Power BI` `Excel` `Pandas` `NumPy` `scikit-learn` `Data Visualization`
 
-What I'm interested in
-→ Business Analytics
-→ Data Analytics
-→ Finance
-→ Data-driven business strategy
+### 📊 Featured Projects
+- 🧖 **[MedSpa Customer Segmentation](https://github.com/PratyushPradhan1801/medspa-customer-segmentation-kpmg)** — K-Means + Power BI
+- 📱 **[Social Media Analytics](https://github.com/PratyushPradhan1801/Social-Media-Analytics-KPMG)** — Python + Data Analysis
 
-Connect
-→ [LinkedIn](https://www.linkedin.com/in/pratyush-pradhan1/)
-→ [GitHub](http://github.com/PratyushPradhan1801)
+### 🎯 Interests
+**Business Analytics · Finance · Marketing Analytics · Business Intelligence**
+
+### 🤝 Connect
+[LinkedIn](https://www.linkedin.com/in/pratyush-pradhan1/) · [GitHub](https://github.com/PratyushPradhan1801)
